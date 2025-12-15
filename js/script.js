@@ -110,7 +110,7 @@ form.addEventListener("submit", function(event) {
         // Se è presente, aggiungiamolo all'array degli indovinati
         //indovinati.push(numero);
     //}
-}
+
 
     //CONFRONTO DEI NUMERI INDOVINATI CON QUELLI CASUALI (ARRAY) ALTERNATIVO
     const indovinati = userNums.filter(n => numeriCasuali.includes(n));
